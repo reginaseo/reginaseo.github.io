@@ -92,13 +92,13 @@ section:last-child { border-bottom: none; }
 }
 
 .headshot {
-  width: 80px;
-  height: 80px;
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center top;
   flex-shrink: 0;
-  margin-top: 0.5rem;
+  margin-top: 0.4rem;
   filter: grayscale(8%);
 }
 
@@ -316,5 +316,5 @@ footer a:hover { text-decoration: underline; }
   h1 { font-size: 1.9rem; }
   section { padding: 3.5rem 0; }
   .about-grid { flex-direction: column; gap: 1.5rem; }
-  .headshot { width: 70px; height: 70px; }
+  .headshot { width: 110px; height: 110px; }
 }
