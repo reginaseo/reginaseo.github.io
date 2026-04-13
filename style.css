@@ -69,6 +69,12 @@ main {
   padding: 0 1.5rem;
 }
 
+/* Kill browser default blue on all content links */
+main a {
+  color: var(--text);
+  text-decoration: none;
+}
+
 section {
   padding: 5rem 0;
   border-bottom: 1px solid var(--border);
@@ -86,13 +92,13 @@ section:last-child { border-bottom: none; }
 }
 
 .headshot {
-  width: 140px;
-  height: 140px;
+  width: 80px;
+  height: 80px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center top;
   flex-shrink: 0;
-  margin-top: 0.4rem;
+  margin-top: 0.5rem;
   filter: grayscale(8%);
 }
 
@@ -129,7 +135,7 @@ h1 {
 }
 
 .bio a {
-  color: inherit;
+  color: var(--text);
   text-decoration: none;
   border-bottom: 1px solid var(--border);
   transition: border-color 0.15s;
@@ -215,7 +221,7 @@ h3 {
 }
 
 .paper-title a {
-  color: inherit;
+  color: var(--text);
   text-decoration: none;
   border-bottom: 1px solid transparent;
   transition: border-color 0.15s;
@@ -310,5 +316,5 @@ footer a:hover { text-decoration: underline; }
   h1 { font-size: 1.9rem; }
   section { padding: 3.5rem 0; }
   .about-grid { flex-direction: column; gap: 1.5rem; }
-  .headshot { width: 110px; height: 110px; }
+  .headshot { width: 70px; height: 70px; }
 }
